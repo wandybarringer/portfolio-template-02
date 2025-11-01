@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1600px;
+  margin: 0 auto;
+  background: black;
+}
+
+header {
+  min-height: 15vh;
+  background: lightblue;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.nav-bar {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  gap: 3.5rem;
+  font-size: 2rem;
+}
+
+.slide-about-me {
+  min-height: 85vh;
+  background: lightcoral;
+  display: flex;
+  justify-content: space-around;
+}
+
+.about-me-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.about-me-image img {
+  height: auto; /* preserves the aspect ratio */
+  width: 85%;
+  border: 3px solid black;
+}
+
+.about-me-text {
+  width: 65%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.about-me-text h1 {
+  font-size: 4rem;
+}
+
+.about-me-text h2 {
+  font-size: 2.8rem;
+}
+
+.about-me-text p {
+  font-size: 1.5rem;
+}
+
+.about-me-text a {
+  font-size: 1.8rem;
+  text-decoration: none;
+  color: black;
+  border: 2px solid black;
+  align-self: start;
+  padding: 1%;
+  background: white;
+}
+
+.project-header {
+  background: lightgreen;
+  min-height: 15vh;
+  position: sticky;
+  top: 0;
+}
+
+.slide-project {
+  background: lightgray;
+  min-height: 85vh;
+}
+
+/* TODO: style project header, first project and second project */
+/* TODO: figure out how to apply a pseudo element to change the content of project header as you scroll down. ISIT POSSIBLE IN CSSS? */
