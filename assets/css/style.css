@@ -8,11 +8,12 @@ body {
   max-width: 1600px;
   margin: 0 auto;
   background: black;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 header {
   min-height: 15vh;
-  background: lightblue;
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -28,7 +29,6 @@ header {
 
 .slide-about-me {
   min-height: 85vh;
-  background: lightcoral;
   display: flex;
   justify-content: space-around;
 }
@@ -43,7 +43,7 @@ header {
 .about-me-image img {
   height: auto; /* preserves the aspect ratio */
   width: 85%;
-  border: 3px solid black;
+  border: 3px solid white;
 }
 
 .about-me-text {
@@ -77,16 +77,118 @@ header {
 }
 
 .project-header {
-  background: lightgreen;
   min-height: 15vh;
-  position: sticky;
+  /* position: sticky;
   top: 0;
+  z-index: 10; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.8rem;
+  animation: riseUp 1s ease-out forwards;
 }
 
-.slide-project {
-  background: lightgray;
-  min-height: 85vh;
+.slide-project,
+.slide-other-projects,
+.slide-closer {
+  min-height: 100vh;
+  display: flex;
+  justify-content: space-around;
 }
 
-/* TODO: style project header, first project and second project */
-/* TODO: figure out how to apply a pseudo element to change the content of project header as you scroll down. ISIT POSSIBLE IN CSSS? */
+.project-image,
+.closer-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 75%;
+  padding: 2%;
+}
+
+.project-image a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.project-image a > img {
+  height: auto;
+  width: 90%;
+  border: 3px solid white;
+}
+
+.closer-image img {
+  height: auto;
+  width: 90%;
+  border: 3px solid white;
+}
+
+.project-text,
+.closer-text {
+  align-self: center;
+  min-height: 80vh;
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  padding: 3%;
+  justify-content: center;
+  transform: scale(0);
+  transition: transform ease-out 300ms;
+  transition-delay: 100ms;
+}
+
+.slide-project:hover .project-text {
+  display: flex;
+  transform: scale(1);
+}
+
+.project-title {
+  font-size: 3rem;
+  padding: 3%;
+  text-align: center;
+}
+
+.project-specs,
+.closer-socials {
+  list-style: none;
+  font-size: 2rem;
+  padding: 3%;
+}
+
+.project-specs li,
+.closer-socials li {
+  display: flex;
+  justify-content: center;
+}
+
+.project-description,
+.closer-statement {
+  font-size: 1.5rem;
+  padding: 3%;
+  text-align: center;
+}
+
+.other-projects-image {
+  min-height: 75vh;
+  width: 30%;
+  padding: 2%;
+}
+
+.other-projects-image img {
+  width: 100%;
+  height: 90%;
+  object-fit: cover;
+  border: 3px solid white;
+}
+
+.slide-closer:hover .closer-text {
+  display: flex;
+  transform: scale(1);
+}
+
+#slide-project-2 {
+  display: flex;
+  flex-direction: row-reverse;
+}
